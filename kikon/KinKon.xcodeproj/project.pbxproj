@@ -1,0 +1,447 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CCE62F934E8340F926B6A6A8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D02DDB43E02F36A8FDF0521 /* AppDelegate.swift */; };
+		E5ECCDD6E95FBFC01FF57E9A /* KinKonSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 985D1B821189A2D7BFDA11EB /* KinKonSettings.swift */; };
+		2CAC3D30DC660AE8520DEB25 /* KinKonController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB7F955879A99629E6BF44DE /* KinKonController.swift */; };
+		8C9CF83404111233B775180F /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8CDB661040F2D92A324D3C3 /* LocationService.swift */; };
+		185AEF89E068225F899CF824 /* SpeedMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD07E6AFF90FD389FA3D8F56 /* SpeedMonitor.swift */; };
+		279960BA0CDE797C130F5080 /* AudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ABE94C81C61FCDEA29F8175 /* AudioService.swift */; };
+		D87BE1FDE7C78105AE19EB2A /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D733563BCF61D099592A6FFF /* MainViewController.swift */; };
+		EC9201F335CFFD4C0946E100 /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A24A5D3052C324EDF4F9959D /* SettingsViewController.swift */; };
+		66A7BE3379F2F29859B1ABF6 /* SimulationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41760E92103D0B996437D2C3 /* SimulationViewController.swift */; };
+		6BA1E029BFF2B4137671D692 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3241D14D3424BACB0893F17F /* LaunchScreen.storyboard */; };
+		CBC5283F86F3B44CD8C09CEA /* kin-kon.wav in Resources */ = {isa = PBXBuildFile; fileRef = A4C2F691CD7BBF05AE2F6176 /* kin-kon.wav */; };
+		32C2441D39629919D1FCCE10 /* KinKonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AB4BC52707F92D15108B5F0 /* KinKonTests.swift */; };
+		BD719D96FD8CB84DDCDA7E1B /* KinKonController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB7F955879A99629E6BF44DE /* KinKonController.swift */; };
+		E9D319CF7EC58CAAC99BC2BB /* SpeedMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD07E6AFF90FD389FA3D8F56 /* SpeedMonitor.swift */; };
+		BA72185A6094EF4EBF41D961 /* KinKonSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 985D1B821189A2D7BFDA11EB /* KinKonSettings.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		996AD237BC284D463E664FFE /* KinKon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KinKon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		71C1B59945E00EFEEDF6C0C2 /* KinKonTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KinKonTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1D02DDB43E02F36A8FDF0521 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		985D1B821189A2D7BFDA11EB /* KinKonSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KinKonSettings.swift; sourceTree = "<group>"; };
+		FB7F955879A99629E6BF44DE /* KinKonController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KinKonController.swift; sourceTree = "<group>"; };
+		B8CDB661040F2D92A324D3C3 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		DD07E6AFF90FD389FA3D8F56 /* SpeedMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedMonitor.swift; sourceTree = "<group>"; };
+		8ABE94C81C61FCDEA29F8175 /* AudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioService.swift; sourceTree = "<group>"; };
+		D733563BCF61D099592A6FFF /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		A24A5D3052C324EDF4F9959D /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		41760E92103D0B996437D2C3 /* SimulationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulationViewController.swift; sourceTree = "<group>"; };
+		3241D14D3424BACB0893F17F /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "LaunchScreen.storyboard"; sourceTree = "<group>"; };
+		A4C2F691CD7BBF05AE2F6176 /* kin-kon.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "kin-kon.wav"; sourceTree = "<group>"; };
+		5AB4BC52707F92D15108B5F0 /* KinKonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KinKonTests.swift; sourceTree = "<group>"; };
+		50540FB5F685DA419AED4635 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C5551065C688AD737C437FE6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0F87A878AEB94E823836E22B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		79A4D45905684BD40D53A6E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		71DC27D9F8E3B109C877BFC4 = {
+			isa = PBXGroup;
+			children = (
+				3190248D7866727F5EC8B894 /* KinKon */,
+				4850AEA815D1D5E0F7060309 /* Tests */,
+				72A79544FC4DD10045022645 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3190248D7866727F5EC8B894 /* KinKon */ = {
+			isa = PBXGroup;
+			children = (
+				1D02DDB43E02F36A8FDF0521 /* AppDelegate.swift */,
+				F3FC2AE7CE6848A7234310B5 /* Models */,
+				971840E7D546B9B87A2D7300 /* Logic */,
+				5701668AAAF5895FE0759242 /* Services */,
+				249CDB86DDD44D97938530B8 /* Controllers */,
+				4541A46D5097AB86EF55A621 /* Resources */,
+				3241D14D3424BACB0893F17F /* LaunchScreen.storyboard */,
+				50540FB5F685DA419AED4635 /* Info.plist */,
+			);
+			path = KinKon;
+			sourceTree = "<group>";
+		};
+		F3FC2AE7CE6848A7234310B5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				985D1B821189A2D7BFDA11EB /* KinKonSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		971840E7D546B9B87A2D7300 /* Logic */ = {
+			isa = PBXGroup;
+			children = (
+				FB7F955879A99629E6BF44DE /* KinKonController.swift */,
+			);
+			path = Logic;
+			sourceTree = "<group>";
+		};
+		5701668AAAF5895FE0759242 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B8CDB661040F2D92A324D3C3 /* LocationService.swift */,
+				DD07E6AFF90FD389FA3D8F56 /* SpeedMonitor.swift */,
+				8ABE94C81C61FCDEA29F8175 /* AudioService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		249CDB86DDD44D97938530B8 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				D733563BCF61D099592A6FFF /* MainViewController.swift */,
+				A24A5D3052C324EDF4F9959D /* SettingsViewController.swift */,
+				41760E92103D0B996437D2C3 /* SimulationViewController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		4541A46D5097AB86EF55A621 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A4C2F691CD7BBF05AE2F6176 /* kin-kon.wav */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4850AEA815D1D5E0F7060309 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				5AB4BC52707F92D15108B5F0 /* KinKonTests.swift */,
+				C5551065C688AD737C437FE6 /* Info.plist */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		72A79544FC4DD10045022645 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				996AD237BC284D463E664FFE /* KinKon.app */,
+				71C1B59945E00EFEEDF6C0C2 /* KinKonTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0BE20C83DACDC7DDF9E73A9D /* KinKon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2EF0BFE4C820F767E4303FC /* Build configuration list for PBXNativeTarget "KinKon" */;
+			buildPhases = (
+				6B366E3A6159DC0A46CE6169 /* Sources */,
+				0F87A878AEB94E823836E22B /* Frameworks */,
+				34E903FB6EA77173817200D0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KinKon;
+			productName = KinKon;
+			productReference = 996AD237BC284D463E664FFE /* KinKon.app */;
+			productType = "com.apple.product-type.application";
+		};
+		641BE904261E8158A805865B /* KinKonTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 737D10EBE73C7027F91DA727 /* Build configuration list for PBXNativeTarget "KinKonTests" */;
+			buildPhases = (
+				0D9FED2C54C8F345B7A1EB3B /* Sources */,
+				79A4D45905684BD40D53A6E7 /* Frameworks */,
+				05CC13D278B010ECCEBEECED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KinKonTests;
+			productName = KinKonTests;
+			productReference = 71C1B59945E00EFEEDF6C0C2 /* KinKonTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0940;
+				ORGANIZATIONNAME = "Kin-Kon";
+				TargetAttributes = {
+					0BE20C83DACDC7DDF9E73A9D = {
+						CreatedOnToolsVersion = 9.4.1;
+						ProvisioningStyle = Automatic;
+					};
+					641BE904261E8158A805865B = {
+						CreatedOnToolsVersion = 9.4.1;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 32D42B6A09FA42C6EFFC8E0F /* Build configuration list for PBXProject "KinKon" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 71DC27D9F8E3B109C877BFC4;
+			productRefGroup = 72A79544FC4DD10045022645 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0BE20C83DACDC7DDF9E73A9D /* KinKon */,
+				641BE904261E8158A805865B /* KinKonTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		34E903FB6EA77173817200D0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6BA1E029BFF2B4137671D692 /* LaunchScreen.storyboard in Resources */,
+				CBC5283F86F3B44CD8C09CEA /* kin-kon.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		05CC13D278B010ECCEBEECED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6B366E3A6159DC0A46CE6169 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CCE62F934E8340F926B6A6A8 /* AppDelegate.swift in Sources */,
+				E5ECCDD6E95FBFC01FF57E9A /* KinKonSettings.swift in Sources */,
+				2CAC3D30DC660AE8520DEB25 /* KinKonController.swift in Sources */,
+				8C9CF83404111233B775180F /* LocationService.swift in Sources */,
+				185AEF89E068225F899CF824 /* SpeedMonitor.swift in Sources */,
+				279960BA0CDE797C130F5080 /* AudioService.swift in Sources */,
+				D87BE1FDE7C78105AE19EB2A /* MainViewController.swift in Sources */,
+				EC9201F335CFFD4C0946E100 /* SettingsViewController.swift in Sources */,
+				66A7BE3379F2F29859B1ABF6 /* SimulationViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0D9FED2C54C8F345B7A1EB3B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32C2441D39629919D1FCCE10 /* KinKonTests.swift in Sources */,
+				BD719D96FD8CB84DDCDA7E1B /* KinKonController.swift in Sources */,
+				E9D319CF7EC58CAAC99BC2BB /* SpeedMonitor.swift in Sources */,
+				BA72185A6094EF4EBF41D961 /* KinKonSettings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		39449EDF7B151AF1BDA56BF2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		453FF012BC101FA2B9706FEF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F28A85BE60487DC1BDCF015E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = KinKon/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kinkon.KinKon;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.0;
+			};
+			name = Debug;
+		};
+		A86756326B10413DEF26E20B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = KinKon/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kinkon.KinKon;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.0;
+			};
+			name = Release;
+		};
+		A6DC6CAC4D2233A7629A1FCC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PLATFORM_DIR)/Developer/Library/Frameworks",
+				);
+				INFOPLIST_FILE = Tests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kinkon.KinKonTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.0;
+			};
+			name = Debug;
+		};
+		62B2CC67EBFCE271C9916763 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PLATFORM_DIR)/Developer/Library/Frameworks",
+				);
+				INFOPLIST_FILE = Tests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kinkon.KinKonTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		32D42B6A09FA42C6EFFC8E0F /* Build configuration list for PBXProject "KinKon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39449EDF7B151AF1BDA56BF2 /* Debug */,
+				453FF012BC101FA2B9706FEF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2EF0BFE4C820F767E4303FC /* Build configuration list for PBXNativeTarget "KinKon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F28A85BE60487DC1BDCF015E /* Debug */,
+				A86756326B10413DEF26E20B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		737D10EBE73C7027F91DA727 /* Build configuration list for PBXNativeTarget "KinKonTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6DC6CAC4D2233A7629A1FCC /* Debug */,
+				62B2CC67EBFCE271C9916763 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

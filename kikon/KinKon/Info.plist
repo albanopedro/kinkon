@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Kin-Kon</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+
+	<!-- Tela de lancamento. Necessaria para o app rodar na resolucao nativa
+	     do iPhone 6 (750x1334) em vez de ser esticado a partir de 320x480. -->
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+
+	<!-- Modo retrato apenas: o layout foi desenhado para leitura rapida com o
+	     aparelho na vertical no painel. -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIRequiresFullScreen</key>
+	<true/>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleLightContent</string>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<true/>
+
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+		<string>location-services</string>
+		<string>gps</string>
+	</array>
+
+	<!-- ============================================================
+	     LOCALIZACAO EM SEGUNDO PLANO (iOS 10.3.3)
+	     ============================================================
+	     "location" mantem o app vivo com a tela apagada recebendo
+	     atualizacoes do CLLocationManager.
+
+	     "audio" e declarado porque o alerta precisa TOCAR estando o app
+	     em segundo plano. Sem ele, o AVAudioPlayer pode ser silenciado
+	     quando o app nao esta em primeiro plano.
+	     ============================================================ -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+		<string>audio</string>
+	</array>
+
+	<!-- No iOS 8..10 estas duas chaves sao as que valem. Sem elas o
+	     requestAlwaysAuthorization() e ignorado SILENCIOSAMENTE e o app
+	     nunca recebe posicao. -->
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>O Kin-Kon usa o GPS para medir a velocidade do carro e avisar quando o limite for atingido. Nenhuma localizacao e gravada ou enviada.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>O Kin-Kon usa o GPS para medir a velocidade do carro e avisar quando o limite for atingido. Nenhuma localizacao e gravada ou enviada.</string>
+
+	<!-- Exigida a partir do iOS 11. Inofensiva no iOS 10.3.3 e deixa o app
+	     pronto caso o aparelho seja atualizado. -->
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>O Kin-Kon usa o GPS para medir a velocidade do carro e avisar quando o limite for atingido. Nenhuma localizacao e gravada ou enviada.</string>
+</dict>
+</plist>
